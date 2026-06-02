@@ -36,3 +36,33 @@ devenv.local.nix
 /terraform/eks/default/.terraform.lock.hcl
 /terraform/eks/default/.terraform.tfstate
 /terraform/eks/default/.terraform.tfstate.backup
+
+# Terraform
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfstate.d/
+.terraform/
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets & credentials
+*.pem
+*.key
+*.env
+.env.*
+!.env.example
+credentials
+aws_credentials
+
+# Build artifacts
+target/
+*.class
+*.jar
+*.war
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
